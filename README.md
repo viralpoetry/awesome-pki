@@ -32,6 +32,8 @@ Root programs keep the list up-to-date and work together on the process standard
 [PKI maturity model](https://pkic.org/pkimm/model/) - by PKI Consortium  
 [PKI Posters](https://www.cem.me/pki) - Posters by Carl Mehner about the entire lifecycle of an SSL certificate
 
+[Renewal is not deployment](https://blog.trstctl.com/renewal-is-not-deployment) - Verifying the certificate a TLS client receives after renewal, by ctlplne studio.
+
 ## Hardware Secure Modules (HSM) & Key management  
 
 [Why I don't like smartcards, HSMs, YubiKeys, etc.](https://news.ycombinator.com/item?id=13031155) - Hacker News  
