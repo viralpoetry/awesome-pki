@@ -46,6 +46,7 @@ Root programs keep the list up-to-date and work together on the process standard
 [NIST Key Management Guidelines](https://csrc.nist.gov/Projects/Key-Management/Key-Management-Guidelines)  
 [NIST Cryptographic Module Validation Program](https://csrc.nist.gov/Projects/Cryptographic-Module-Validation-Program/Modules-In-Process/Modules-In-Process-List)  
 [Commercial Cryptographic Key Management in 2018](https://www.malgregator.com/post/key-management/)  
+[Azure Key Vault KSP: AD CS CA keys in Azure Key Vault](https://github.com/SECOTRON/azure-key-vault-key-storage-provider) - SECOTRON  
 
 
 ## Books  
